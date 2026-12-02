@@ -1,5 +1,5 @@
 window.SYNC = {
- "last_sync": "2026-11-30",
+ "last_sync": "2026-12-02",
  "extra_watched": [
   [
    "Dua Lipa: Live from Mexico",
@@ -754,6 +754,14 @@ window.SYNC = {
    "2026-11-22",
    1,
    168259
+  ],
+  [
+   "Belle de Jour",
+   1967,
+   4.0,
+   "2026-11-30",
+   1,
+   649
   ]
  ]
 };
