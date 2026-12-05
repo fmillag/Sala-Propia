@@ -1,5 +1,5 @@
 window.SYNC = {
- "last_sync": "2026-12-04",
+ "last_sync": "2026-12-05",
  "extra_watched": [
   [
    "Dua Lipa: Live from Mexico",
@@ -224,6 +224,13 @@ window.SYNC = {
    3.5,
    "2026-11-22",
    18900
+  ],
+  [
+   "The Godfather Part III",
+   1990,
+   4.0,
+   "2026-12-04",
+   242
   ]
  ],
  "diary": [
@@ -762,6 +769,14 @@ window.SYNC = {
    "2026-11-30",
    1,
    649
+  ],
+  [
+   "The Godfather Part III",
+   1990,
+   4.0,
+   "2026-12-04",
+   0,
+   242
   ]
  ]
 };
