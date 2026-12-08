@@ -1,5 +1,5 @@
 window.SYNC = {
- "last_sync": "2026-12-07",
+ "last_sync": "2026-12-08",
  "extra_watched": [
   [
    "Dua Lipa: Live from Mexico",
@@ -238,6 +238,13 @@ window.SYNC = {
    3.0,
    "2026-12-06",
    11524
+  ],
+  [
+   "Criss Cross",
+   1949,
+   3.5,
+   "2026-12-07",
+   22112
   ]
  ],
  "diary": [
@@ -792,6 +799,14 @@ window.SYNC = {
    "2026-12-06",
    0,
    11524
+  ],
+  [
+   "Criss Cross",
+   1949,
+   3.5,
+   "2026-12-07",
+   0,
+   22112
   ]
  ]
 };
