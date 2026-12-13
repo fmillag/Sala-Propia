@@ -1,5 +1,5 @@
 window.SYNC = {
- "last_sync": "2026-12-12",
+ "last_sync": "2026-12-13",
  "extra_watched": [
   [
    "Dua Lipa: Live from Mexico",
@@ -252,6 +252,13 @@ window.SYNC = {
    3.5,
    "2026-12-08",
    1381071
+  ],
+  [
+   "You Can See Everything",
+   2026,
+   5.0,
+   "2026-12-12",
+   1765072
   ]
  ],
  "diary": [
@@ -822,6 +829,14 @@ window.SYNC = {
    "2026-12-08",
    0,
    1381071
+  ],
+  [
+   "You Can See Everything",
+   2026,
+   5.0,
+   "2026-12-12",
+   0,
+   1765072
   ]
  ]
 };
