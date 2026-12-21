@@ -1,5 +1,5 @@
 window.SYNC = {
- "last_sync": "2026-12-20",
+ "last_sync": "2026-12-21",
  "extra_watched": [
   [
    "Dua Lipa: Live from Mexico",
@@ -280,6 +280,13 @@ window.SYNC = {
    4.0,
    "2026-12-19",
    1286656
+  ],
+  [
+   "The Last of the Mohicans",
+   1992,
+   4.0,
+   "2026-12-20",
+   9361
   ]
  ],
  "diary": [
@@ -890,6 +897,14 @@ window.SYNC = {
    "2026-12-19",
    0,
    1286656
+  ],
+  [
+   "The Last of the Mohicans",
+   1992,
+   4.0,
+   "2026-12-20",
+   0,
+   9361
   ]
  ]
 };
