@@ -1,5 +1,5 @@
 window.SYNC = {
- "last_sync": "2026-12-21",
+ "last_sync": "2026-12-22",
  "extra_watched": [
   [
    "Dua Lipa: Live from Mexico",
@@ -287,6 +287,13 @@ window.SYNC = {
    4.0,
    "2026-12-20",
    9361
+  ],
+  [
+   "Dune: Part Three",
+   2026,
+   5.0,
+   "2026-12-21",
+   1170608
   ]
  ],
  "diary": [
@@ -905,6 +912,14 @@ window.SYNC = {
    "2026-12-20",
    0,
    9361
+  ],
+  [
+   "Dune: Part Three",
+   2026,
+   5.0,
+   "2026-12-21",
+   0,
+   1170608
   ]
  ]
 };
