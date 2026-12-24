@@ -1,5 +1,5 @@
 window.SYNC = {
- "last_sync": "2026-12-23",
+ "last_sync": "2026-12-24",
  "extra_watched": [
   [
    "Dua Lipa: Live from Mexico",
