@@ -1,5 +1,5 @@
 window.SYNC = {
- "last_sync": "2026-12-25",
+ "last_sync": "2026-12-26",
  "extra_watched": [
   [
    "Dua Lipa: Live from Mexico",
@@ -294,6 +294,13 @@ window.SYNC = {
    5.0,
    "2026-12-21",
    1170608
+  ],
+  [
+   "Avengers: Doomsday",
+   2026,
+   2.0,
+   "2026-12-25",
+   1003596
   ]
  ],
  "diary": [
@@ -928,6 +935,14 @@ window.SYNC = {
    "2026-12-24",
    1,
    771
+  ],
+  [
+   "Avengers: Doomsday",
+   2026,
+   2.0,
+   "2026-12-25",
+   0,
+   1003596
   ]
  ]
 };
