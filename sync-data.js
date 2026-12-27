@@ -1,5 +1,5 @@
 window.SYNC = {
- "last_sync": "2026-12-26",
+ "last_sync": "2026-12-27",
  "extra_watched": [
   [
    "Dua Lipa: Live from Mexico",
@@ -301,6 +301,13 @@ window.SYNC = {
    2.0,
    "2026-12-25",
    1003596
+  ],
+  [
+   "The Further Mis-Adventures of Cliff Booth",
+   2026,
+   3.5,
+   "2026-12-26",
+   1457866
   ]
  ],
  "diary": [
@@ -943,6 +950,14 @@ window.SYNC = {
    "2026-12-25",
    0,
    1003596
+  ],
+  [
+   "The Further Mis-Adventures of Cliff Booth",
+   2026,
+   3.5,
+   "2026-12-26",
+   0,
+   1457866
   ]
  ]
 };
